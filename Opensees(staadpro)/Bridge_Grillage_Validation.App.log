@@ -1,0 +1,21 @@
+04/13/2026 23:37:08	Reading UID database.
+04/13/2026 23:37:08	Start loading STAAD model.
+04/13/2026 23:37:08	Reading model file.
+04/13/2026 23:37:08	Reading model file is complete.
+04/13/2026 23:37:08	Processing support.
+04/13/2026 23:37:08	Processing springs.
+04/13/2026 23:37:08	Processing properties.
+04/13/2026 23:37:08	Processing physical properties.
+04/13/2026 23:37:08	Processing constants.
+04/13/2026 23:37:08	Processing surface constants.
+04/13/2026 23:37:08	Processing BETA constants.
+04/13/2026 23:37:08	Processing hidden analytical member loads.
+04/13/2026 23:37:08	Processing command list for member release.
+04/13/2026 23:37:08	Processing command list for member offset.
+04/13/2026 23:37:08	Processing command list for member specs (cracked).
+04/13/2026 23:37:08	Processing command list for member specs (axial).
+04/13/2026 23:37:08	Processing command list for element release.
+04/13/2026 23:37:08	Processing command list for element offset.
+04/13/2026 23:37:08	Processing command list for element plate stress directive.
+04/13/2026 23:37:09	End Processing command list.
+04/13/2026 23:37:09	End loading STAAD model.

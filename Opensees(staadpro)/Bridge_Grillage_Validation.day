@@ -1,0 +1,116 @@
+                          PROGRAM: STAAD.Pro
+                          VERSION: 22.00.00.15     
+                21:13:23: 4  ENTERING STAAD                                    
+                21:13:23: 8  USING 64 BIT STAAD ENGINE                         
+                21:13:23: 9  ENTERING MAINN                                    
+                21:13:23: 9  START JOB INFORMATION                             
+                21:13:23:10  INPUT WIDTH 79                                    
+                21:13:23:11  UNIT METER KN                                     
+                21:13:23:12  JOINT COORDINATES                                 
+                21:13:23:13  ENTERING JOINTC                                   
+                21:13:23:14  JOINTC NEWJ                                 400000
+                21:13:23:15  MAX NODE NO.                                    55
+                21:13:23:15  MEMBER INCIDENCES                                 
+                21:13:23:17  DEFINE MATERIAL START                             
+                21:13:23:18  MEMBER PROPERTY                                   
+                21:13:24:73    ++ Finished Reading Member Properties ...       
+                21:13:24:73  CONSTANTS                                         
+                21:13:24:75  SUPPORTS                                          
+                21:13:24:75  ENTERING SUPPORT                                  
+                21:13:24:76  LOAD 1 LOADTYPE DEAD                              
+                21:13:24:77  DUPLICATE ELEMENT CHECK                           
+                21:13:24:78  CHECKING STRUCTURAL INTEGRITY                     
+                21:13:24:79  CHECK UNCONNECTED JOINTS AND                      
+                21:13:24:80  CALCULATE MAX JOINT CONNECTIVITY                  
+                21:13:24:80  CHECK MULTIPLE STRUCTURES                         
+                21:13:24:81  MINIMIZING MATRIX BANDWIDTH                       
+                21:13:24:82  ENTERING RENMBR2                                  
+                21:13:24:83  MINMAX=                                         11
+                21:13:24:84  INTERCHANGES                                     0
+                21:13:24:84  MAXGBND=                                         6
+                21:13:24:85  MAXDIFF=                                         6
+                21:13:24:86  MINMAX =                                         6
+                21:13:24:87  ENTERING SUPPORT                                  
+                21:13:24:88  NRJOLD                                           0
+                21:13:24:89  SUPPORT NOLD                                     0
+                21:13:24:89  SUPPORT N                                      295
+                21:13:24:90  BEFORE LOADPR                                     
+                21:13:24:91  REOPEN AS DIR                                    0
+                21:13:24:92  ENTER LOADPR                                      
+                21:13:24:93  PERFORM ANALYSIS                                  
+                21:13:24:94  pdel iter                                        0
+                21:13:24:95  MAXIMUM E =                           2.900755E+01
+                21:13:24:96  MINIMUM E =                           2.900755E+01
+                21:13:24:97  MBW DOF BAND=                                   42
+                21:13:24:98  NUMBER OF PRIMARY CASES                          1
+                21:13:24:98  NUMBER OF CASES                                 26
+                21:13:24:99  #OF CASES W/ELEM INMEMORY                       26
+                21:13:25: 0  MEMORY FOR MEMBER LOADS                      29328
+                21:13:25: 1  Using 64-bit analysis engine                      
+                21:13:25: 2  BEFORE SOLVER 1                                   
+                21:13:25: 3  Start Input for Next Load Case                    
+                21:13:25: 4  case no=    1 seq. no=   1 idynl= 0               
+                21:13:25: 5  MASSSET                                          0
+                21:13:25: 5  LOADEND ISLAVE                                   0
+                21:13:25: 6  NVPREV                                           0
+                21:13:25: 7  AMAXNON                               1.148294E+01
+                21:13:25: 8  IRECSIZL=                                     4000
+                21:13:25: 9  MTX BLOCKSIZE=                               12390
+                21:13:25: 9  MI=                                            295
+                21:13:25:10  NORECL=                                          4
+                21:13:25:11  NORECL1=                                         1
+                21:13:25:11  IWORD=                                       32000
+                21:13:25:12  JRECSIZE=                                     4000
+                21:13:25:13  IWORDJ=                                      32000
+                21:13:25:14  IBYTE=                                           4
+                21:13:25:14  JOINTS=                                         55
+                21:13:25:15  MEMBERS=                                        94
+                21:13:25:16  PLATES =                                         0
+                21:13:25:17  SOLIDS =                                         0
+                21:13:25:17  NO. OF EQUATIONS=                              295
+                21:13:25:18  idyn=                                            0
+                21:13:25:19  ipd=                                             0
+                21:13:25:20  icablanl=                                        0
+                21:13:25:20  ++ Processing Element Stiffness Matrix.           
+                21:13:25:23  BANDWIDTH FROM ELEMENTS                         42
+                21:13:25:24  NV1                                              1
+                21:13:25:25  ++ Processing Global Stiffness Matrix.            
+                21:13:25:25  MBAND                                           42
+                21:13:25:26  NBLOCK                                           1
+                21:13:25:27  NEQB                                           295
+                21:13:25:27  NBLK                                             1
+                21:13:25:29    ++ Finished Processing Global Stiffness Matrix. 
+                21:13:25:30  ++ Processing Triangular Factorization-2.         
+                21:13:25:30  NBLK                                             1
+                21:13:25:32  NBLOCK=                                          1
+                21:13:25:32    ++ Finished Triangular Factorization.           
+                21:13:25:35  ++ Calculating Joint Displacement.                
+                21:13:25:35  FORWARD SUBSTITUTE                                
+                21:13:25:35  BACK SUBSTITUTE                                   
+                21:13:25:37  END REDLD                                         
+                21:13:25:37    ++ Finished Joint Displacement Calculation.     
+                21:13:25:38  ++ Calculating Element Forces & Reactions.        
+                21:13:25:40  COMBINATION CASES=                               0
+                21:13:25:40  MAX CM MEMORY (KILOWORDS)                       63
+                21:13:25:41  AFTER SOLVER 1                                    
+                21:13:25:43  REOPEN AS SEQ                                    0
+                21:13:25:44  PRINT MEMBER FORCES                               
+                21:13:25:44  PRINT SUPPORT REACTIO                             
+                21:13:25:45  FINISH                                            
+                21:13:25:46  All Commands FINISHed                             
+                21:13:25:47  DATASAVE for SPRO GUI                             
+                21:13:25:48  ++ Creating Displacement File (DSP)...            
+                21:13:25:50  ++ Creating Reaction File (REA)...                
+                21:13:25:51  ++ Creating Section Force File (BEN)...           
+                21:13:25:53  ENTERING SECTNM110 IQ=                          94
+                21:13:25:53               NSEC=                              11
+                21:13:25:54             ISECTN=                               0
+                21:13:25:59  SECTNM110 DO 925                                  
+                21:13:25:61  ++ Creating Section Force File (BMD)...           
+                21:13:25:63  ++ Creating Section Displace File (SEC)...        
+                21:13:25:63  ENTERING ENVLP1 ITYP1=                          -5
+                21:13:25:64  SECT DISPLACE                                     
+                21:13:25:68  ++ Creating Section Displace File (SCN)...        
+                21:13:25:70  ALLOCATED CM MEMORY (KILOWORDS)             100000
+                21:13:25:70  MAX CM MEMORY (KILOWORDS)                       63
+                21:13:25:71  DBS LONG SEC NAME                                 
